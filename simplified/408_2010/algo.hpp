@@ -12,4 +12,5 @@ void _408_2010_algo_test();
 
 void _408_2010_algo_test(int length, int left_move_count);
 
+void _408_2010_algo_entrance(int argc, char* argv[]);
 

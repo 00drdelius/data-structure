@@ -49,3 +49,21 @@ void _408_2010_algo_test(int length, int left_move_count) {
     std::cout<< "after left moving " << left_move_count<< ":\n";
     print_array(left_move, length);
 }
+
+void _408_2010_algo_entrance(int argc, char* argv[]){
+    switch (argc) {
+        case 1:
+            _408_2010_algo_test(20, 5);
+            break;
+        case 3:
+            _408_2010_algo_test(std::stoi(argv[1]), std::stoi(argv[2]));
+            break;
+        default:
+        std::cerr << "unsupported arguments: ";
+            for (int i=1;i<argc;i++){
+                std::cerr << argv[i] << " ";
+            }
+            std::cout << std::endl;
+            std::cerr << "usage: ./<executable> <length> <left_move>" << std::endl;
+    }
+}
