@@ -13,7 +13,7 @@ Node* operate(Node* node, int n);
 
 std::ostream& operator<<(std::ostream& s, const Node* node);
 
-int randint(int seed = 42, int min = -5, int max = 5);
+inline int randint(int seed = 42, int min = -5, int max = 5);
 
 void _408_2015_test(int length, int min = -5, int max = 5, int seed = 42);
 

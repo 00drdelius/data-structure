@@ -46,7 +46,7 @@ Node *operate(Node *node, int n){
     return node;
 }
 
-int randint(int seed, int min, int max){
+inline int randint(int seed, int min, int max){
     static std::mt19937 gen(seed);
     static std::uniform_int_distribution<int> dist(min, max);
     return dist(gen);
